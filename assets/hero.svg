@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
+<defs>
+
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0.2">
+    <stop offset="0" stop-color="#bff4ff"/><stop offset="0.4" stop-color="#19d3ff"/><stop offset="1" stop-color="#2f6bff"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="0.78" cy="0.15" r="0.6">
+    <stop offset="0" stop-color="#19d3ff" stop-opacity="0.16"/><stop offset="1" stop-color="#19d3ff" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="hair" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#19d3ff"/><stop offset="1" stop-color="#19d3ff" stop-opacity="0.2"/>
+  </linearGradient>
+  <filter id="neon" x="-20%" y="-60%" width="140%" height="220%">
+    <feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="soft" x="-100%" y="-100%" width="300%" height="300%">
+    <feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<rect x="0.5" y="0.5" width="1199" height="519" rx="22" fill="#04060d" stroke="#17223d"/>
+<rect x="0.5" y="0.5" width="1199" height="519" rx="22" fill="url(#glow)"/>
+<g fill="#ffffff">
+<circle cx="391" cy="83" r="1.3" opacity="0.28"><animate attributeName="opacity" values="0.28;0.1;0.28" dur="4.6s" repeatCount="indefinite"/></circle>
+<circle cx="118" cy="302" r="1" opacity="0.37"><animate attributeName="opacity" values="0.37;0.1;0.37" dur="2.7s" repeatCount="indefinite"/></circle>
+<circle cx="503" cy="128" r="1" opacity="0.48"><animate attributeName="opacity" values="0.48;0.1;0.48" dur="4.6s" repeatCount="indefinite"/></circle>
+<circle cx="153" cy="119" r="1.3" opacity="0.57"><animate attributeName="opacity" values="0.57;0.1;0.57" dur="2.7s" repeatCount="indefinite"/></circle>
+<circle cx="702" cy="31" r="0.8" opacity="0.28"><animate attributeName="opacity" values="0.28;0.1;0.28" dur="4.6s" repeatCount="indefinite"/></circle>
+<circle cx="350" cy="79" r="0.6" opacity="0.56"><animate attributeName="opacity" values="0.56;0.1;0.56" dur="3.9s" repeatCount="indefinite"/></circle>
+<circle cx="816" cy="58" r="1" opacity="0.60"><animate attributeName="opacity" values="0.60;0.1;0.60" dur="3.4s" repeatCount="indefinite"/></circle>
+<circle cx="657" cy="38" r="0.6" opacity="0.59"><animate attributeName="opacity" values="0.59;0.1;0.59" dur="3.7s" repeatCount="indefinite"/></circle>
+<circle cx="638" cy="401" r="1" opacity="0.57"/>
+<circle cx="544" cy="158" r="1.6" opacity="0.35"/>
+<circle cx="932" cy="48" r="0.8" opacity="0.54"/>
+<circle cx="1046" cy="377" r="0.8" opacity="0.58"/>
+<circle cx="93" cy="266" r="0.8" opacity="0.67"/>
+<circle cx="187" cy="254" r="0.6" opacity="0.78"/>
+<circle cx="98" cy="290" r="1.6" opacity="0.73"/>
+<circle cx="379" cy="359" r="1" opacity="0.52"/>
+<circle cx="953" cy="41" r="0.6" opacity="0.77"/>
+<circle cx="569" cy="343" r="0.6" opacity="0.65"/>
+<circle cx="374" cy="300" r="1.3" opacity="0.70"/>
+<circle cx="344" cy="202" r="1.3" opacity="0.44"/>
+<circle cx="1123" cy="187" r="1" opacity="0.31"/>
+<circle cx="76" cy="396" r="0.8" opacity="0.66"/>
+<circle cx="479" cy="472" r="1" opacity="0.29"/>
+<circle cx="540" cy="285" r="0.8" opacity="0.70"/>
+<circle cx="1032" cy="147" r="1" opacity="0.79"/>
+<circle cx="817" cy="199" r="0.8" opacity="0.33"/>
+<circle cx="215" cy="124" r="0.8" opacity="0.26"/>
+<circle cx="993" cy="99" r="0.8" opacity="0.25"/>
+<circle cx="504" cy="194" r="1" opacity="0.43"/>
+<circle cx="155" cy="442" r="1" opacity="0.61"/>
+<circle cx="885" cy="238" r="1.6" opacity="0.68"/>
+<circle cx="1045" cy="411" r="1" opacity="0.47"/>
+<circle cx="474" cy="251" r="1" opacity="0.28"/>
+<circle cx="86" cy="112" r="0.8" opacity="0.31"/>
+<circle cx="720" cy="58" r="1" opacity="0.33"/>
+<circle cx="127" cy="191" r="0.6" opacity="0.29"/>
+<circle cx="253" cy="197" r="1.3" opacity="0.39"/>
+<circle cx="419" cy="191" r="0.6" opacity="0.31"/>
+<circle cx="586" cy="503" r="1" opacity="0.52"/>
+<circle cx="108" cy="58" r="0.8" opacity="0.66"/>
+<circle cx="575" cy="358" r="1" opacity="0.26"/>
+<circle cx="1136" cy="274" r="0.8" opacity="0.63"/>
+<circle cx="1092" cy="391" r="0.8" opacity="0.79"/>
+<circle cx="1032" cy="360" r="0.8" opacity="0.54"/>
+<circle cx="1085" cy="187" r="0.8" opacity="0.54"/>
+<circle cx="932" cy="173" r="0.8" opacity="0.59"/>
+<circle cx="943" cy="391" r="0.8" opacity="0.69"/>
+<circle cx="978" cy="382" r="0.8" opacity="0.36"/>
+<circle cx="591" cy="377" r="0.6" opacity="0.68"/>
+<circle cx="567" cy="104" r="1" opacity="0.78"/>
+<circle cx="537" cy="482" r="0.8" opacity="0.78"/>
+<circle cx="439" cy="118" r="0.8" opacity="0.51"/>
+<circle cx="407" cy="251" r="1" opacity="0.71"/>
+<circle cx="576" cy="338" r="1.6" opacity="0.60"/>
+<circle cx="998" cy="67" r="1" opacity="0.68"/>
+<circle cx="897" cy="249" r="0.8" opacity="0.49"/>
+<circle cx="761" cy="50" r="1.3" opacity="0.47"/>
+<circle cx="483" cy="487" r="1.3" opacity="0.34"/>
+<circle cx="1186" cy="20" r="1" opacity="0.75"/>
+<circle cx="964" cy="80" r="1.6" opacity="0.58"/>
+<circle cx="570" cy="482" r="0.8" opacity="0.55"/>
+<circle cx="162" cy="13" r="1.3" opacity="0.61"/>
+<circle cx="632" cy="480" r="1" opacity="0.79"/>
+<circle cx="237" cy="450" r="0.6" opacity="0.39"/>
+<circle cx="354" cy="128" r="1" opacity="0.43"/>
+<circle cx="653" cy="430" r="0.6" opacity="0.75"/>
+<circle cx="426" cy="239" r="1" opacity="0.70"/>
+<circle cx="620" cy="426" r="1" opacity="0.32"/>
+<circle cx="186" cy="265" r="1.6" opacity="0.49"/>
+<circle cx="224" cy="8" r="1.6" opacity="0.33"/>
+<circle cx="174" cy="321" r="0.6" opacity="0.56"/>
+<circle cx="393" cy="269" r="1" opacity="0.52"/>
+<circle cx="928" cy="455" r="0.6" opacity="0.39"/>
+<circle cx="335" cy="398" r="1" opacity="0.50"/>
+<circle cx="39" cy="460" r="0.6" opacity="0.49"/>
+<circle cx="734" cy="263" r="1" opacity="0.36"/>
+<circle cx="335" cy="264" r="1.6" opacity="0.51"/>
+<circle cx="1125" cy="361" r="0.8" opacity="0.76"/>
+<circle cx="1067" cy="109" r="1" opacity="0.33"/>
+<circle cx="150" cy="231" r="0.6" opacity="0.62"/>
+<circle cx="515" cy="114" r="0.8" opacity="0.68"/>
+<circle cx="1072" cy="84" r="1.3" opacity="0.60"/>
+<circle cx="441" cy="135" r="0.8" opacity="0.78"/>
+<circle cx="267" cy="490" r="1" opacity="0.74"/>
+<circle cx="199" cy="345" r="0.8" opacity="0.34"/>
+<circle cx="519" cy="268" r="0.8" opacity="0.48"/>
+<circle cx="430" cy="53" r="0.8" opacity="0.26"/>
+<circle cx="664" cy="230" r="0.6" opacity="0.46"/>
+<circle cx="621" cy="156" r="0.6" opacity="0.31"/>
+<circle cx="1097" cy="122" r="0.6" opacity="0.30"/>
+<circle cx="329" cy="466" r="0.8" opacity="0.40"/>
+<circle cx="160" cy="221" r="1.3" opacity="0.70"/>
+<circle cx="313" cy="82" r="1" opacity="0.56"/>
+<circle cx="838" cy="51" r="0.6" opacity="0.69"/>
+<circle cx="224" cy="461" r="0.8" opacity="0.77"/>
+<circle cx="760" cy="413" r="0.6" opacity="0.58"/>
+<circle cx="270" cy="140" r="0.6" opacity="0.50"/>
+<circle cx="409" cy="287" r="0.8" opacity="0.59"/>
+<circle cx="57" cy="366" r="0.6" opacity="0.78"/>
+<circle cx="317" cy="98" r="0.8" opacity="0.60"/>
+<circle cx="637" cy="111" r="1" opacity="0.53"/>
+<circle cx="217" cy="182" r="0.6" opacity="0.80"/>
+<circle cx="50" cy="15" r="1" opacity="0.55"/>
+<circle cx="231" cy="247" r="1" opacity="0.31"/>
+<circle cx="979" cy="226" r="1" opacity="0.55"/>
+<circle cx="1062" cy="499" r="0.8" opacity="0.63"/>
+<circle cx="1173" cy="180" r="1.6" opacity="0.74"/>
+<circle cx="872" cy="77" r="0.8" opacity="0.79"/>
+<circle cx="1000" cy="13" r="1.3" opacity="0.66"/>
+<circle cx="310" cy="89" r="0.6" opacity="0.62"/>
+</g>
+<!-- glowing waves, as in the site hero -->
+<g fill="none" stroke-linecap="round">
+  <animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="9s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+  <path d="M0,450 C180,400 320,490 480,440 S760,380 920,450 S1120,470 1200,440" stroke="#2f6bff" stroke-width="1.4" opacity="0.7" filter="url(#neon)"/>
+  <path d="M0,430 C150,370 300,490 450,430 S750,370 900,430 S1100,470 1200,410" stroke="#19d3ff" stroke-width="2" filter="url(#neon)"/>
+  <path d="M0,430 C150,370 300,490 450,430 S750,370 900,430 S1100,470 1200,410" stroke="#ffffff" stroke-width="2.4" stroke-dasharray="90 1500" filter="url(#soft)">
+    <animate attributeName="stroke-dashoffset" values="1590;0" dur="5s" repeatCount="indefinite"/>
+  </path>
+</g>
+
+<!-- text -->
+<circle cx="74" cy="104" r="4" fill="#19d3ff" filter="url(#soft)">
+  <animate attributeName="opacity" values="1;0.4;1" dur="2.4s" repeatCount="indefinite"/>
+</circle>
+<text x="88" y="109" font-family="'JetBrains Mono', Consolas, 'SF Mono', monospace" font-size="14" letter-spacing="3" fill="#19d3ff">DEVELOPER · AI &amp; DATA SCIENCE · INDIA</text>
+<text x="68" y="172" font-family="'Space Grotesk', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="46" font-weight="600" letter-spacing="-1.5" fill="#eaf6ff">Curious by</text>
+<text x="62" y="282" font-family="'Space Grotesk', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="128" font-weight="700" letter-spacing="-6" fill="url(#accent)">default.</text>
+<text x="70" y="332" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="20" fill="#8a9bb8">I'm <tspan fill="#eaf6ff" font-weight="600">Nishchal Ahuja</tspan>, a developer from India.</text>
+<text x="70" y="364" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="16" fill="#8a9bb8">I solve problems in C++, build for the web, and explore AI.</text>
+
+<!-- about-me card (no logo: a code mark inside an orbit ring) -->
+<g transform="rotate(2 970 245)">
+  <rect x="800" y="62" width="340" height="356" rx="20" fill="#0c1426" fill-opacity="0.92" stroke="#17223d"/>
+  <g transform="translate(970 142)">
+    <circle r="62" fill="none" stroke="#19d3ff" stroke-opacity="0.35" stroke-dasharray="3 7"/>
+    <g><animateTransform attributeName="transform" type="rotate" values="0;360" dur="12s" repeatCount="indefinite"/>
+      <circle cx="62" cy="0" r="4" fill="#19d3ff" filter="url(#soft)"/></g>
+    <circle r="46" fill="#0a1020" stroke="#19d3ff" stroke-width="1.5" filter="url(#soft)"/>
+    <text x="0" y="9" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'SF Mono', monospace" font-size="26" font-weight="bold" fill="url(#accent)">&lt;/&gt;</text>
+  </g>
+  <text x="970" y="242" text-anchor="middle" font-family="'Space Grotesk', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="25" font-weight="700" fill="#eaf6ff">Nishchal Ahuja</text>
+  <text x="970" y="266" text-anchor="middle" font-family="'JetBrains Mono', Consolas, 'SF Mono', monospace" font-size="12" letter-spacing="2.4" fill="#19d3ff">DEVELOPER · LEARNER</text>
+  <line x1="828" y1="284" x2="1112" y2="284" stroke="#17223d"/>
+  <g font-size="14">
+    <text x="828" y="312" font-family="'JetBrains Mono', Consolas, 'SF Mono', monospace" font-size="11" letter-spacing="1.6" fill="#8a9bb8">SOLVING</text>
+    <text x="922" y="312" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" fill="#eaf6ff">DSA in C++</text>
+    <text x="828" y="338" font-family="'JetBrains Mono', Consolas, 'SF Mono', monospace" font-size="11" letter-spacing="1.6" fill="#8a9bb8">BUILDING</text>
+    <text x="922" y="338" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" fill="#eaf6ff">Full-stack web apps</text>
+    <text x="828" y="364" font-family="'JetBrains Mono', Consolas, 'SF Mono', monospace" font-size="11" letter-spacing="1.6" fill="#8a9bb8">STUDYING</text>
+    <text x="922" y="364" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" fill="#eaf6ff">CSE · AI &amp; Data Science</text>
+  </g>
+  <rect x="828" y="380" width="190" height="26" rx="13" fill="#4ade80" fill-opacity="0.1" stroke="#4ade80" stroke-opacity="0.5"/>
+  <circle cx="845" cy="393" r="4" fill="#4ade80"><animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/></circle>
+  <text x="857" y="398" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13" fill="#eaf6ff">Open to collaboration</text>
+</g>
+
+</svg>
