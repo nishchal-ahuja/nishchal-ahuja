@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg?v=3" alt="Hi, I'm Nishchal. A developer from India. I solve problems in C++, build for the web, and explore AI." width="100%"/>
+  <img src="assets/hero-v2.svg" alt="Hi, I'm Nishchal. A developer from India. I solve problems in C++, build for the web, and explore AI." width="100%"/>
 </p>
 
 <p align="center">
@@ -24,5 +24,5 @@
 </p>
 
 <p align="center">
-  <img src="assets/footer.svg?v=3" alt="Thanks for stopping by. © 2026 Nishchal Ahuja" width="100%"/>
+  <img src="assets/footer-v2.svg" alt="Thanks for stopping by. © 2026 Nishchal Ahuja" width="100%"/>
 </p>
