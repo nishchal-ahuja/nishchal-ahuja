@@ -20,5 +20,9 @@
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/nishchal-ahuja"><img src="assets/connect.svg" alt="Let's connect. Connect on LinkedIn: in/nishchal-ahuja" width="100%"/></a>
+</p>
+
+<p align="center">
   <img src="assets/footer.svg" alt="Curious by default. © 2026 Nishchal Ahuja" width="100%"/>
 </p>
